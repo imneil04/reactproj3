@@ -141,7 +141,7 @@ export default function Resume() {
                                     {["Github","Git", "Vite", "Vercel", "Turbopack", "Webpack", "Visual Studio IDE", "Visual Studio Code",
                                     "Eclipse IDE",
                                     "Figma",
-                                    "Powershell", "ChatGPT / Codex", "TFS / Azure DevOps"].map((tech) => (
+                                    "Powershell", "ChatGPT / Codex", "TFS / Azure DevOps", "Claude AI"].map((tech) => (
                                         <span key={tech} className="px-3 py-1 bg-gray-800 rounded-full text-sm hover:bg-cyan-600 transition">{tech}</span>
                                     ))}
                                 </div>
@@ -168,6 +168,33 @@ export default function Resume() {
                     <section id="projects" className="max-w-5xl mx-auto px-6 py-16">
                         <h2 className="text-2xl font-semibold mb-10">Passion Projects <i className="fa-solid fa-list-check"></i></h2>
                         <div className="grid md:grid-cols-2 gap-6">
+                            
+                            {/**PROJ 10 */}
+                            <motion.div whileHover={{ scale: 1.03 }}
+                                        className="bg-gray-900 p-6 rounded-2xl border border-gray-800">
+                                <h3 className="text-xl font-semibold mb-2">Shift Management Web App (Next.js)</h3>
+                                <p className="text-gray-400 text-justify leading-relaxed mb-4">
+                                    A modern full-stack web application that can help healthcare and clinic teams manage schedule changes, 
+                                    letting staff trade or pick up shifts while admins approve requests from one dashboard. 
+                                    Built with React, Next.js, TypeScript, Tailwind CSS and Supabase, it features a role-based access, 
+                                    with a foundation designed to scale as teams and needs grow.
+                                </p>
+                                <div className="mt-5">
+                                    <a href="https://reactproj10.vercel.app/" target="_blank" rel="noopener noreferrer" 
+                                        className="
+                                        px-4 py-3 
+                                        bg-black 
+                                        text-white rounded-lg hover:bg-emerald-700 transition-all">
+                                    View Project
+                                </a>
+                                </div>
+                                <div className="rounded-full bg-gray-600">
+                                     <p className="text-gray-300 text-sm mt-7 p-2">
+                                        <span className="text-cyan-500
+                                         font-semibold">Please note</span>: refresh website page after clicking button for better viewing experience.
+                                    </p>
+                                </div>
+                            </motion.div>
 
                             {/**PROJ 9 */}
                             <motion.div whileHover={{ scale: 1.03 }}
